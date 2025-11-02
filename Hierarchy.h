@@ -10,6 +10,7 @@ namespace Company {
         Hierarchy** subordonee;
     public:
         Hierarchy(string, string, double, int);
+        Hierarchy(const Hierarchy&);
         void addsub(Hierarchy*);
         void afficher() const;
         void afficherallinf()const;

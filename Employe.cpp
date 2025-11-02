@@ -7,6 +7,14 @@ Company::Employe::Employe(string nom, string pre, double ind):nom(nom),prenom(pr
 	this->matricule = ++idmatc;
 }
 
+Company::Employe::Employe(const Employe& E)
+{
+	this->matricule = E.matricule;
+	this->nom = E.nom;
+	this->prenom = E.prenom;
+	this->indicesal = E.indicesal;
+}
+
 void Company::Employe::afficher() const
 {
 		cout << "**** INFO EMPLOYEE ****" << endl;

@@ -13,6 +13,7 @@ namespace Company {
 		double indicesal;
 	public:
 		Employe(string, string, double);
+		Employe(const Employe&);
 		void afficher() const;
 		static void salaryincrease(double);
 		double calculate_salary()const;

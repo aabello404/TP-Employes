@@ -17,11 +17,13 @@ int main()
 	//E1.afficher();
 	//H1.afficherallinf();
 	Employe T1("ABBAS", "ABDULRAHEEM BEELLO", 4.8);
-	T1.afficher();
+	//T1.afficher();
 	Commerciaux R("ABBAS", "ABDULRAHEEM BEELLO", 4.8, 2);
-	R.afficher();
-	cout << R.calculate_salary() << endl;
-
+	//R.afficher();
+	//cout << R.calculate_salary() << endl;
+	Hierarchy HY(H1);
+	HY.afficher();
+	H1.afficher();
 
 }
 //Employe E1("ABBAS", "ABDULRAHEEM BEELLO", 4.8) , E2("USMAN","AMINA",3.1);

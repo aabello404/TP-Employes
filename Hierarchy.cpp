@@ -11,6 +11,18 @@ Company::Hierarchy::Hierarchy(string nom, string pre, double ind, int max):Emplo
 	}
 }
 
+Company::Hierarchy::Hierarchy(const Hierarchy&H):Employe(H)
+{
+	this->maxsub = H.maxsub;
+	this->nbsub = H.nbsub;
+	this->subordonee = new Hierarchy * [this->maxsub];
+	for (int i = 0; i < this->maxsub; i++)
+	{
+		this->subordonee[i] = H.subordonee[i];
+	}
+	
+}
+
 void Company::Hierarchy::addsub(Hierarchy *E)
 {
 	if (this->nbsub>= 0 && this->nbsub<this->maxsub)
